@@ -319,7 +319,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -333,7 +333,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 60
+  spritePixelsToUnits: 150
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -1108,7 +1108,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UI Theme_33
+      name: U_frame
       rect:
         serializedVersion: 2
         x: 12
@@ -1117,7 +1117,7 @@ TextureImporter:
         height: 66
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 6, y: 6, z: 6, w: 0}
+      border: {x: 5, y: 5, z: 5, w: 0}
       customData: 
       outline: []
       physicsShape: []
@@ -2208,7 +2208,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UI Theme_83
+      name: scroll
       rect:
         serializedVersion: 2
         x: 118
@@ -4096,7 +4096,6 @@ TextureImporter:
       UI Theme_29: -4582058691428244158
       UI Theme_3: -4060352293072544964
       UI Theme_32: 8238497351342919985
-      UI Theme_33: 1932912799830468383
       UI Theme_34: 8449546277532909255
       UI Theme_35: -4628359502231270855
       UI Theme_36: -4483876305080361425
@@ -4151,7 +4150,6 @@ TextureImporter:
       UI Theme_80: -5794735482869602044
       UI Theme_81: 5277092121009871812
       UI Theme_82: 4432070424504667777
-      UI Theme_83: 5856660142594135136
       UI Theme_84: -4244559429848633464
       UI Theme_86: 2950210141033417910
       UI Theme_88: 1334975054310482847
@@ -4166,6 +4164,8 @@ TextureImporter:
       UI Theme_97: -120116811
       UI Theme_98: 2039442239
       UI Theme_99: 965414573
+      U_frame: 1932912799830468383
+      scroll: 5856660142594135136
       timeButton: 2156267119604925467
       timeMaybe2: -4371474177170408130
       timeThing: -4487884102591328191

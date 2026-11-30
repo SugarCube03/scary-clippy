@@ -17,7 +17,7 @@ public class KeySlot : MonoBehaviour
         isFilled = true;
         item.transform.position = transform.position;      // snap the item into the slot
         item.GetComponent<Collider2D>().enabled = false;   // so Clippy can't pick it up again
-        door.SetActive(false);                             // open the door
+        door.SetActive(!door.activeSelf);                             // open the door
         LevelManager levelManager = FindFirstObjectByType<LevelManager>();
         if (levelManager != null)
         {
