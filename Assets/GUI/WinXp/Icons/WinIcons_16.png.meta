@@ -586,6 +586,28 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: small_file_16
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 81
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbe70e7c47add4231953f579210f0ae5
+      internalID: -36972569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -624,6 +646,7 @@ TextureImporter:
       WinIcons_16_8: 1687797267
       WinIcons_16_9: 2001452986
       bin_empty: 727997596
+      small_file_16: -36972569
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

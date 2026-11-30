@@ -12,12 +12,14 @@ public class ScreenPiece : MonoBehaviour, IPickable
     {
         transform.SetParent(player);                         // follow Clippy
         transform.localPosition = new Vector3(0f, 1f, 0f);   // sit on Clippy's head
+        foreach (ICarryReaction r in GetComponents<ICarryReaction>()) r.OnPickedUp();
     }
 
     public void PutDown()
     {
         transform.position = transform.parent.position;      // drop where Clippy is
-        transform.SetParent(null);                           // stop following
+        transform.SetParent(null);   
+        foreach (ICarryReaction r in GetComponents<ICarryReaction>()) r.OnPutDown();                        // stop following
 
         // added by Amber
         if (destination != null)
