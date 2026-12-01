@@ -6,6 +6,7 @@ using UnityEngine;
 public class ScreenPiece : MonoBehaviour, IPickable
 {
     public string itemId = "key";                                  // added by Luoyi: used by KeySlot
+    [SerializeField] private bool hideOnDistination = false;
     [SerializeField] private CollectibleDestination destination;   // added by Amber
 
     public void PickUp(Transform player)

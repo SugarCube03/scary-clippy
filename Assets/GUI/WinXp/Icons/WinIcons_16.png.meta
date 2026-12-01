@@ -595,7 +595,7 @@ TextureImporter:
         width: 12
         height: 15
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -604,6 +604,50 @@ TextureImporter:
       bones: []
       spriteID: cbe70e7c47add4231953f579210f0ae5
       internalID: -36972569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextFile_16
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 128
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5a7a2c978852468eb0392e8c9e4a497
+      internalID: -895470418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: World_16
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 176
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 573ea1daae65e43ac92d90ebf68d5ec0
+      internalID: 868414984
       vertices: []
       indices: 
       edges: []
@@ -626,6 +670,7 @@ TextureImporter:
     nameFileIdTable:
       Recycle_Bin: 405173662
       Recycle_Bin_Shadow: -342977374
+      TextFile_16: -895470418
       WinIcons_16_0: 6522159722824397994
       WinIcons_16_1: 749904315212271348
       WinIcons_16_10: 1506616924
@@ -645,6 +690,7 @@ TextureImporter:
       WinIcons_16_7: -1034245579
       WinIcons_16_8: 1687797267
       WinIcons_16_9: 2001452986
+      World_16: 868414984
       bin_empty: 727997596
       small_file_16: -36972569
   mipmapLimitGroupName: 
