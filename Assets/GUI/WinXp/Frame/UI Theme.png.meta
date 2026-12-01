@@ -2145,10 +2145,10 @@ TextureImporter:
       name: UI Theme_80
       rect:
         serializedVersion: 2
-        x: 13
-        y: 208
-        width: 107
-        height: 296
+        x: 114
+        y: 209
+        width: 5
+        height: 1
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2167,10 +2167,10 @@ TextureImporter:
       name: UI Theme_81
       rect:
         serializedVersion: 2
-        x: 33
-        y: 414
-        width: 17
-        height: 90
+        x: 35
+        y: 481
+        width: 14
+        height: 22
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2230,16 +2230,16 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UI Theme_84
+      name: slider
       rect:
         serializedVersion: 2
-        x: 249
-        y: 442
-        width: 24
-        height: 62
+        x: 250
+        y: 489
+        width: 21
+        height: 13
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 8, y: 5, z: 8, w: 5}
       customData: 
       outline: []
       physicsShape: []
@@ -4150,7 +4150,6 @@ TextureImporter:
       UI Theme_80: -5794735482869602044
       UI Theme_81: 5277092121009871812
       UI Theme_82: 4432070424504667777
-      UI Theme_84: -4244559429848633464
       UI Theme_86: 2950210141033417910
       UI Theme_88: 1334975054310482847
       UI Theme_89: -8450083884003743324
@@ -4166,6 +4165,7 @@ TextureImporter:
       UI Theme_99: 965414573
       U_frame: 1932912799830468383
       scroll: 5856660142594135136
+      slider: -4244559429848633464
       timeButton: 2156267119604925467
       timeMaybe2: -4371474177170408130
       timeThing: -4487884102591328191

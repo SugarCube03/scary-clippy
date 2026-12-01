@@ -1,0 +1,2610 @@
+fileFormatVersion: 2
+guid: ab6f44d61e4de4b8996aa494865af278
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8235025694952445051
+    second: UI Theme2_0
+  - first:
+      213: -5473989611145852956
+    second: UI Theme2_1
+  - first:
+      213: -3443336608073921239
+    second: UI Theme2_2
+  - first:
+      213: -8268626157418199045
+    second: UI Theme2_3
+  - first:
+      213: 8435171969715040813
+    second: UI Theme2_4
+  - first:
+      213: -8348751821535891654
+    second: UI Theme2_5
+  - first:
+      213: 8647744919921888006
+    second: UI Theme2_6
+  - first:
+      213: 3674987847651962782
+    second: UI Theme2_7
+  - first:
+      213: 9066934692447477070
+    second: UI Theme2_8
+  - first:
+      213: 6718535815816674870
+    second: UI Theme2_9
+  - first:
+      213: -4665439995403875444
+    second: UI Theme2_10
+  - first:
+      213: -2654742003283337113
+    second: UI Theme2_11
+  - first:
+      213: -6556340866481923878
+    second: UI Theme2_12
+  - first:
+      213: 5397768484250693474
+    second: UI Theme2_13
+  - first:
+      213: 7922278579977241253
+    second: UI Theme2_14
+  - first:
+      213: -3981492732656407581
+    second: UI Theme2_15
+  - first:
+      213: 6008304784680220652
+    second: UI Theme2_16
+  - first:
+      213: 491761923163595182
+    second: UI Theme2_17
+  - first:
+      213: -6083563302712079642
+    second: UI Theme2_18
+  - first:
+      213: -3287584964499819673
+    second: UI Theme2_19
+  - first:
+      213: 8652413260988835755
+    second: UI Theme2_20
+  - first:
+      213: -5979909859765859090
+    second: UI Theme2_21
+  - first:
+      213: -2225635797944627560
+    second: UI Theme2_22
+  - first:
+      213: 6583695351808346277
+    second: UI Theme2_23
+  - first:
+      213: -8285326236700208877
+    second: UI Theme2_24
+  - first:
+      213: 6225034991749274752
+    second: UI Theme2_25
+  - first:
+      213: -6453227464581801243
+    second: UI Theme2_26
+  - first:
+      213: -2549208492418894509
+    second: UI Theme2_27
+  - first:
+      213: 2422158746021631130
+    second: UI Theme2_28
+  - first:
+      213: -4248464694929857573
+    second: UI Theme2_29
+  - first:
+      213: -7150581332331878318
+    second: UI Theme2_30
+  - first:
+      213: 832054049360654836
+    second: UI Theme2_31
+  - first:
+      213: -955324762819334130
+    second: UI Theme2_32
+  - first:
+      213: -2099584479290343252
+    second: UI Theme2_33
+  - first:
+      213: 2019164981812441279
+    second: UI Theme2_34
+  - first:
+      213: -6629621442579812187
+    second: UI Theme2_35
+  - first:
+      213: 7848827317197748143
+    second: UI Theme2_36
+  - first:
+      213: -8968258225412060237
+    second: UI Theme2_37
+  - first:
+      213: 2425952870583365524
+    second: UI Theme2_38
+  - first:
+      213: -1310650646815317392
+    second: UI Theme2_39
+  - first:
+      213: 7804848083525684983
+    second: UI Theme2_40
+  - first:
+      213: 6162853023608826115
+    second: UI Theme2_41
+  - first:
+      213: -4410160714862082976
+    second: UI Theme2_42
+  - first:
+      213: 1325151933794664432
+    second: UI Theme2_43
+  - first:
+      213: -1516321312535147880
+    second: UI Theme2_44
+  - first:
+      213: -4440288683357895029
+    second: UI Theme2_45
+  - first:
+      213: 3675436924673638955
+    second: UI Theme2_46
+  - first:
+      213: -2910136713066999672
+    second: UI Theme2_47
+  - first:
+      213: -1080007931744666028
+    second: UI Theme2_48
+  - first:
+      213: 8709414301397996565
+    second: UI Theme2_49
+  - first:
+      213: 6666680437235175956
+    second: UI Theme2_50
+  - first:
+      213: -4879773537086866976
+    second: UI Theme2_51
+  - first:
+      213: 1092778960401387971
+    second: UI Theme2_52
+  - first:
+      213: -5850101235068829820
+    second: UI Theme2_53
+  - first:
+      213: -4239678191413433600
+    second: UI Theme2_54
+  - first:
+      213: -8471854825586152328
+    second: UI Theme2_55
+  - first:
+      213: -6388326488364555347
+    second: UI Theme2_56
+  - first:
+      213: -23032411943014246
+    second: UI Theme2_57
+  - first:
+      213: -6480586290963415586
+    second: UI Theme2_58
+  - first:
+      213: -5111645614346322600
+    second: UI Theme2_59
+  - first:
+      213: -2351743893976512913
+    second: UI Theme2_60
+  - first:
+      213: -4105248301829483374
+    second: UI Theme2_61
+  - first:
+      213: 7460838145005874734
+    second: UI Theme2_62
+  - first:
+      213: -1815436781765626271
+    second: UI Theme2_63
+  - first:
+      213: -1414191965300826473
+    second: UI Theme2_64
+  - first:
+      213: -1710920815335159764
+    second: UI Theme2_65
+  - first:
+      213: -9189268352180658981
+    second: UI Theme2_66
+  - first:
+      213: -2547998577955763955
+    second: UI Theme2_67
+  - first:
+      213: 2106091911287400640
+    second: UI Theme2_68
+  - first:
+      213: 5236968044167150489
+    second: UI Theme2_69
+  - first:
+      213: 2686824124245078497
+    second: UI Theme2_70
+  - first:
+      213: 1350465479931962892
+    second: UI Theme2_71
+  - first:
+      213: 7758634434908956903
+    second: UI Theme2_72
+  - first:
+      213: 5640381029963276680
+    second: UI Theme2_73
+  - first:
+      213: -3681653437750889298
+    second: UI Theme2_74
+  - first:
+      213: 8803251687533305974
+    second: UI Theme2_75
+  - first:
+      213: -508706880532603201
+    second: UI Theme2_76
+  - first:
+      213: 4740843649753210440
+    second: UI Theme2_77
+  - first:
+      213: 3967625539879135966
+    second: UI Theme2_78
+  - first:
+      213: -2553346358498190688
+    second: UI Theme2_79
+  - first:
+      213: 6721240089550995873
+    second: UI Theme2_80
+  - first:
+      213: 7876121383966143602
+    second: UI Theme2_81
+  - first:
+      213: -91532786114197769
+    second: UI Theme2_82
+  - first:
+      213: 4659447106846431989
+    second: UI Theme2_83
+  - first:
+      213: -73755300251840042
+    second: UI Theme2_84
+  - first:
+      213: 9098020024322601925
+    second: UI Theme2_85
+  - first:
+      213: 1947016512531560215
+    second: UI Theme2_86
+  - first:
+      213: -3472808477057546430
+    second: UI Theme2_87
+  - first:
+      213: -6218961465152008983
+    second: UI Theme2_88
+  - first:
+      213: -356418765815120712
+    second: UI Theme2_89
+  - first:
+      213: 7865575934615636488
+    second: UI Theme2_90
+  - first:
+      213: -5626678759081685569
+    second: UI Theme2_91
+  - first:
+      213: 8777924694301068536
+    second: UI Theme2_92
+  - first:
+      213: -788045407895142922
+    second: UI Theme2_93
+  - first:
+      213: 2084895915760463130
+    second: UI Theme2_94
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UI Theme2_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 991
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74dadf0d30b84270800000000000000
+      internalID: 8235025694952445051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 991
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7097b737b7804b0800000000000000
+      internalID: -5473989611145852956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_2
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 991
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92dc7a9399fc630d0800000000000000
+      internalID: -3443336608073921239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_3
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 991
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7c592a150ff3d80800000000000000
+      internalID: -8268626157418199045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 991
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22723a0730cf0570800000000000000
+      internalID: 8435171969715040813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_5
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 991
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f257fa376432c80800000000000000
+      internalID: -8348751821535891654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_6
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 991
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b022cdf26f20870800000000000000
+      internalID: 8647744919921888006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_7
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 991
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f2c2df9fd200330800000000000000
+      internalID: 3674987847651962782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_8
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 991
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d5ff8601934dd70800000000000000
+      internalID: 9066934692447477070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_9
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 991
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63efd786ab80d3d50800000000000000
+      internalID: 6718535815816674870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_10
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 991
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b4d01fa07014fb0800000000000000
+      internalID: -4665439995403875444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_11
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 991
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760ecf3a636782bd0800000000000000
+      internalID: -2654742003283337113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_12
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 991
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8d7fa08b23305a0800000000000000
+      internalID: -6556340866481923878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_13
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 915
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26faf8b76d9b8ea40800000000000000
+      internalID: 5397768484250693474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_14
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 927
+        width: 19
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2ca3bf46691fd60800000000000000
+      internalID: 7922278579977241253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_15
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 920
+        width: 18
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb273a5475eeb8c0800000000000000
+      internalID: -3981492732656407581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_16
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 825
+        width: 15
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7f4294e59c16350800000000000000
+      internalID: 6008304784680220652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_17
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 789
+        width: 18
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1aa381dd613d600800000000000000
+      internalID: 491761923163595182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_18
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 681
+        width: 27
+        height: 302
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea8e358867d29ba0800000000000000
+      internalID: -6083563302712079642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_19
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 956
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763b216a4e62062d0800000000000000
+      internalID: -3287584964499819673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_20
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 935
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba76e17b40c831870800000000000000
+      internalID: 8652413260988835755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_21
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 935
+        width: 26
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeccccb5aa7130da0800000000000000
+      internalID: -5979909859765859090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_22
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 935
+        width: 13
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e0e10a804fc11e0800000000000000
+      internalID: -2225635797944627560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_23
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 917
+        width: 22
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a84de16a0cfd5b50800000000000000
+      internalID: 6583695351808346277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_24
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 818
+        width: 23
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 311924d6fab940d80800000000000000
+      internalID: -8285326236700208877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_25
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 818
+        width: 23
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c9795e754c36650800000000000000
+      internalID: 6225034991749274752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_26
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 955
+        width: 99
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea9ec6cfc78176a0800000000000000
+      internalID: -6453227464581801243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_27
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 968
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35576f6e1646f9cd0800000000000000
+      internalID: -2549208492418894509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_28
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 962
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94993edb8c3d9120800000000000000
+      internalID: 2422158746021631130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_29
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 962
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3eae98edb6a05c0800000000000000
+      internalID: -4248464694929857573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_30
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 922
+        width: 99
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258a1d4e92804cc90800000000000000
+      internalID: -7150581332331878318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_31
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 889
+        width: 99
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1311edfbc0c8b00800000000000000
+      internalID: 832054049360654836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_32
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 910
+        width: 231
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00f40390310eb2f0800000000000000
+      internalID: -955324762819334130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_33
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 835
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0c9f74a07ccd2e0800000000000000
+      internalID: -2099584479290343252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_34
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 889
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0b6db5ad3850c10800000000000000
+      internalID: 2019164981812441279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_35
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 856
+        width: 18
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0b7b75c6adef3a0800000000000000
+      internalID: -6629621442579812187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_36
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 866
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa734f03cd2acec60800000000000000
+      internalID: 7848827317197748143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_37
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 866
+        width: 26
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bbc65ce8a85a8380800000000000000
+      internalID: -8968258225412060237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_38
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 866
+        width: 13
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fe5f45847baa120800000000000000
+      internalID: 2425952870583365524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_39
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 871
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072efeb4e22afcde0800000000000000
+      internalID: -1310650646815317392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_40
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 895
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fecf68eaf3605c60800000000000000
+      internalID: 7804848083525684983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_41
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 887
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309652b3c2ad68550800000000000000
+      internalID: 6162853023608826115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_42
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 887
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06443442236fbc2c0800000000000000
+      internalID: -4410160714862082976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_43
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 882
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ffb04fa9a2e36210800000000000000
+      internalID: 1325151933794664432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_44
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 878
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a0df0dcc1f4fae0800000000000000
+      internalID: -1516321312535147880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_45
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 878
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b860448d7fce062c0800000000000000
+      internalID: -4440288683357895029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_46
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 875
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22c681e866c10330800000000000000
+      internalID: 3675436924673638955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_47
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 869
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88091d9f31e1d97d0800000000000000
+      internalID: -2910136713066999672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_48
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 869
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e31c9128a0301f0800000000000000
+      internalID: -1080007931744666028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_49
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 868
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514d884a92e0ed870800000000000000
+      internalID: 8709414301397996565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_50
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 860
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412d27c398ec48c50800000000000000
+      internalID: 6666680437235175956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_51
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 860
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9f59972df874cb0800000000000000
+      internalID: -4879773537086866976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_52
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 851
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1deb8bca45a2f00800000000000000
+      internalID: 1092778960401387971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_53
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 851
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ff5affbe340dea0800000000000000
+      internalID: -5850101235068829820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_54
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 792
+        width: 18
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00be4dec523a925c0800000000000000
+      internalID: -4239678191413433600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_55
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 842
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c22440ceced6a80800000000000000
+      internalID: -8471854825586152328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_56
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 842
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3efc7d7ea1857a0800000000000000
+      internalID: -6388326488364555347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_57
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 637
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90f0d3b42c2eaff0800000000000000
+      internalID: -23032411943014246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_58
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 637
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddfbde9a155016a0800000000000000
+      internalID: -6480586290963415586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_59
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 637
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d343b7569cf09b0800000000000000
+      internalID: -5111645614346322600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_60
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 637
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6606d4736dec5fd0800000000000000
+      internalID: -2351743893976512913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_61
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 637
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2949da68b6a3707c0800000000000000
+      internalID: -4105248301829483374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_62
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 637
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e62cf73c83a8760800000000000000
+      internalID: 7460838145005874734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_63
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 535
+        width: 23
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1667ea69dd54ec6e0800000000000000
+      internalID: -1815436781765626271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_64
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 535
+        width: 23
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e580876e7cf5ce0800000000000000
+      internalID: -1414191965300826473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_65
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 535
+        width: 23
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28402355969148e0800000000000000
+      internalID: -1710920815335159764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_66
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 535
+        width: 23
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc588ade19297080800000000000000
+      internalID: -9189268352180658981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_67
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 535
+        width: 23
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d090fb01bc0b3acd0800000000000000
+      internalID: -2547998577955763955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_68
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 542
+        width: 68
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8eb9c4f675a3d10800000000000000
+      internalID: 2106091911287400640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_69
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 572
+        width: 68
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99bb7a480b27da840800000000000000
+      internalID: 5236968044167150489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_70
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 572
+        width: 68
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1f39b3e44894520800000000000000
+      internalID: 2686824124245078497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_71
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 571
+        width: 7
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06a5cce231ddb210800000000000000
+      internalID: 1350465479931962892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_72
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 620
+        width: 51
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8acda59e43cab60800000000000000
+      internalID: 7758634434908956903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_73
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 509
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88120d8a9a8a64e40800000000000000
+      internalID: 5640381029963276680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_74
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 509
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea433c064b328ecc0800000000000000
+      internalID: -3681653437750889298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_75
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 509
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670e7c7a4ce6b2a70800000000000000
+      internalID: 8803251687533305974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_76
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 509
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe9e0399c5b0f8f0800000000000000
+      internalID: -508706880532603201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_77
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 509
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ed43f6e2cdac140800000000000000
+      internalID: 4740843649753210440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_78
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 509
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda634a3866df0730800000000000000
+      internalID: 3967625539879135966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_79
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 509
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa9d21e301b09cd0800000000000000
+      internalID: -2553346358498190688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_80
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 208
+        width: 107
+        height: 296
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a14dc33044a64d50800000000000000
+      internalID: 6721240089550995873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_81
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 414
+        width: 17
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274f8235baa9d4d60800000000000000
+      internalID: 7876121383966143602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_82
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 486
+        width: 66
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f68c5e7a6fcabef0800000000000000
+      internalID: -91532786114197769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_83
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 486
+        width: 130
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa9d45f47ea9a040800000000000000
+      internalID: 4659447106846431989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scrolly
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 489
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 2, y: 2, z: 2, w: 2}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1df28f1f7f9fef0800000000000000
+      internalID: -73755300251840042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_85
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 476
+        width: 52
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3b32d3209a24e70800000000000000
+      internalID: 9098020024322601925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_86
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 463
+        width: 30
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7177341d331350b10800000000000000
+      internalID: 1947016512531560215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_87
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 366
+        width: 28
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2470500071b1ecfc0800000000000000
+      internalID: -3472808477057546430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_88
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 478
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec85c53f7fc1b9a0800000000000000
+      internalID: -6218961465152008983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_89
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 232
+        width: 19
+        height: 274
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc7e48550fbd0bf0800000000000000
+      internalID: -356418765815120712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_90
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 450
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a40a093a3282d60800000000000000
+      internalID: 7865575934615636488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_91
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 422
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd43b3ea750ae1b0800000000000000
+      internalID: -5626678759081685569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_92
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 394
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fcc1f4800471d970800000000000000
+      internalID: 8777924694301068536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_93
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 366
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd388370ec4015f0800000000000000
+      internalID: -788045407895142922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Theme2_94
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 338
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1da0940ac90fec10800000000000000
+      internalID: 2084895915760463130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ridges
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 493
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2258a9a62d0b4d81b4d380fc859820c
+      internalID: 225468161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 21e9d41bcb85f4034a5e36d4a1ed1d4e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UI Theme2_0: 8235025694952445051
+      UI Theme2_1: -5473989611145852956
+      UI Theme2_10: -4665439995403875444
+      UI Theme2_11: -2654742003283337113
+      UI Theme2_12: -6556340866481923878
+      UI Theme2_13: 5397768484250693474
+      UI Theme2_14: 7922278579977241253
+      UI Theme2_15: -3981492732656407581
+      UI Theme2_16: 6008304784680220652
+      UI Theme2_17: 491761923163595182
+      UI Theme2_18: -6083563302712079642
+      UI Theme2_19: -3287584964499819673
+      UI Theme2_2: -3443336608073921239
+      UI Theme2_20: 8652413260988835755
+      UI Theme2_21: -5979909859765859090
+      UI Theme2_22: -2225635797944627560
+      UI Theme2_23: 6583695351808346277
+      UI Theme2_24: -8285326236700208877
+      UI Theme2_25: 6225034991749274752
+      UI Theme2_26: -6453227464581801243
+      UI Theme2_27: -2549208492418894509
+      UI Theme2_28: 2422158746021631130
+      UI Theme2_29: -4248464694929857573
+      UI Theme2_3: -8268626157418199045
+      UI Theme2_30: -7150581332331878318
+      UI Theme2_31: 832054049360654836
+      UI Theme2_32: -955324762819334130
+      UI Theme2_33: -2099584479290343252
+      UI Theme2_34: 2019164981812441279
+      UI Theme2_35: -6629621442579812187
+      UI Theme2_36: 7848827317197748143
+      UI Theme2_37: -8968258225412060237
+      UI Theme2_38: 2425952870583365524
+      UI Theme2_39: -1310650646815317392
+      UI Theme2_4: 8435171969715040813
+      UI Theme2_40: 7804848083525684983
+      UI Theme2_41: 6162853023608826115
+      UI Theme2_42: -4410160714862082976
+      UI Theme2_43: 1325151933794664432
+      UI Theme2_44: -1516321312535147880
+      UI Theme2_45: -4440288683357895029
+      UI Theme2_46: 3675436924673638955
+      UI Theme2_47: -2910136713066999672
+      UI Theme2_48: -1080007931744666028
+      UI Theme2_49: 8709414301397996565
+      UI Theme2_5: -8348751821535891654
+      UI Theme2_50: 6666680437235175956
+      UI Theme2_51: -4879773537086866976
+      UI Theme2_52: 1092778960401387971
+      UI Theme2_53: -5850101235068829820
+      UI Theme2_54: -4239678191413433600
+      UI Theme2_55: -8471854825586152328
+      UI Theme2_56: -6388326488364555347
+      UI Theme2_57: -23032411943014246
+      UI Theme2_58: -6480586290963415586
+      UI Theme2_59: -5111645614346322600
+      UI Theme2_6: 8647744919921888006
+      UI Theme2_60: -2351743893976512913
+      UI Theme2_61: -4105248301829483374
+      UI Theme2_62: 7460838145005874734
+      UI Theme2_63: -1815436781765626271
+      UI Theme2_64: -1414191965300826473
+      UI Theme2_65: -1710920815335159764
+      UI Theme2_66: -9189268352180658981
+      UI Theme2_67: -2547998577955763955
+      UI Theme2_68: 2106091911287400640
+      UI Theme2_69: 5236968044167150489
+      UI Theme2_7: 3674987847651962782
+      UI Theme2_70: 2686824124245078497
+      UI Theme2_71: 1350465479931962892
+      UI Theme2_72: 7758634434908956903
+      UI Theme2_73: 5640381029963276680
+      UI Theme2_74: -3681653437750889298
+      UI Theme2_75: 8803251687533305974
+      UI Theme2_76: -508706880532603201
+      UI Theme2_77: 4740843649753210440
+      UI Theme2_78: 3967625539879135966
+      UI Theme2_79: -2553346358498190688
+      UI Theme2_8: 9066934692447477070
+      UI Theme2_80: 6721240089550995873
+      UI Theme2_81: 7876121383966143602
+      UI Theme2_82: -91532786114197769
+      UI Theme2_83: 4659447106846431989
+      UI Theme2_85: 9098020024322601925
+      UI Theme2_86: 1947016512531560215
+      UI Theme2_87: -3472808477057546430
+      UI Theme2_88: -6218961465152008983
+      UI Theme2_89: -356418765815120712
+      UI Theme2_9: 6718535815816674870
+      UI Theme2_90: 7865575934615636488
+      UI Theme2_91: -5626678759081685569
+      UI Theme2_92: 8777924694301068536
+      UI Theme2_93: -788045407895142922
+      UI Theme2_94: 2084895915760463130
+      ridges: 225468161
+      scrolly: -73755300251840042
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
