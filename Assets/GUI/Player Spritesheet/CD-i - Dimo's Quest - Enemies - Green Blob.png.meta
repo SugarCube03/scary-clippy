@@ -1,0 +1,1781 @@
+fileFormatVersion: 2
+guid: 860ae7621357bdb408059a649bed1217
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5531914901866045991
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_0
+  - first:
+      213: -4541309586868403992
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_1
+  - first:
+      213: -5974226428655466661
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_2
+  - first:
+      213: 9071287593661826572
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_3
+  - first:
+      213: 3614807550944433977
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_4
+  - first:
+      213: -4007330908740427515
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_5
+  - first:
+      213: -7143323125192419904
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_6
+  - first:
+      213: -2925686952737835893
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_7
+  - first:
+      213: 2701422556873959205
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_8
+  - first:
+      213: 7581255006907851413
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_9
+  - first:
+      213: 6173376641830527918
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_10
+  - first:
+      213: -7822722415129407431
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_11
+  - first:
+      213: -2540064108740121983
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_12
+  - first:
+      213: -8248277927865919165
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_13
+  - first:
+      213: -4206399952091815057
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_14
+  - first:
+      213: -5596002289229254828
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_15
+  - first:
+      213: 3767094909175913103
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_16
+  - first:
+      213: -2111265976562603891
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_17
+  - first:
+      213: -7831531156467368027
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_18
+  - first:
+      213: 5843459788188428456
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_19
+  - first:
+      213: 2671993734560425753
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_20
+  - first:
+      213: 6603215559751315637
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_21
+  - first:
+      213: 5810132794117195528
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_22
+  - first:
+      213: 3222993040446738970
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_23
+  - first:
+      213: -8032225283523007703
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_24
+  - first:
+      213: -1660584433737302797
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_25
+  - first:
+      213: 2697560689017431220
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_26
+  - first:
+      213: 761432185805434598
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_27
+  - first:
+      213: 6289772269621409805
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_28
+  - first:
+      213: 5662642436869963350
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_29
+  - first:
+      213: 7562319534060947625
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_30
+  - first:
+      213: -7632302729875212563
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_31
+  - first:
+      213: 8590162282366325956
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_32
+  - first:
+      213: -1055038408456479192
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_33
+  - first:
+      213: 3787503783144981176
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_34
+  - first:
+      213: -5119553604995114722
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_35
+  - first:
+      213: 5103005522881803198
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_36
+  - first:
+      213: 8836778462644011599
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_37
+  - first:
+      213: 5910744815772202729
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_38
+  - first:
+      213: 5132157630586437147
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_39
+  - first:
+      213: 645047675826160272
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_40
+  - first:
+      213: -5787010821716197406
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_41
+  - first:
+      213: 7865417240369039816
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_42
+  - first:
+      213: -8823808496908680353
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_43
+  - first:
+      213: -3480066464899326676
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_44
+  - first:
+      213: 5057957012887185830
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_45
+  - first:
+      213: -8918562362507972221
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_46
+  - first:
+      213: -6165741210709886480
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_47
+  - first:
+      213: 6585592739639196913
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_48
+  - first:
+      213: 8316346867314442428
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_49
+  - first:
+      213: -9003794129128507296
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_50
+  - first:
+      213: -5802702062454651363
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_51
+  - first:
+      213: 8217354089040545905
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_52
+  - first:
+      213: 1875152337670573360
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_53
+  - first:
+      213: -6276054010164086754
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_54
+  - first:
+      213: 9196840206884023566
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_55
+  - first:
+      213: -397322764491952811
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_56
+  - first:
+      213: 2412999059478275651
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_57
+  - first:
+      213: 5907833211687156164
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_58
+  - first:
+      213: -5628872373154833546
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_59
+  - first:
+      213: -4158743108201607740
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_60
+  - first:
+      213: 5255364234380996350
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_61
+  - first:
+      213: 4663559765939827281
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_62
+  - first:
+      213: -2314946896606967849
+    second: CD-i - Dimo's Quest - Enemies - Green Blob_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 152
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd9592c4b0ba33b0800000000000000
+      internalID: -5531914901866045991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 152
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e002abddf60af0c0800000000000000
+      internalID: -4541309586868403992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_2
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 152
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b578d3847b8471da0800000000000000
+      internalID: -5974226428655466661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_3
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 152
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c060f933100b3ed70800000000000000
+      internalID: 9071287593661826572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_4
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 153
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9375175c0506a2230800000000000000
+      internalID: 3614807550944433977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_5
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 153
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501651f25c91368c0800000000000000
+      internalID: -4007330908740427515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_6
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 154
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5921fe671dddc90800000000000000
+      internalID: -7143323125192419904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 137
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84f01aa73fd567d0800000000000000
+      internalID: -2925686952737835893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_8
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 137
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52723b2b0816d7520800000000000000
+      internalID: 2701422556873959205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_9
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 137
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592e466f247063960800000000000000
+      internalID: 7581255006907851413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_10
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 137
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3a009095d3ca550800000000000000
+      internalID: 6173376641830527918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_11
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 137
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930d9b5f86b107390800000000000000
+      internalID: -7822722415129407431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_12
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 136
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a63d3a621efbcd0800000000000000
+      internalID: -2540064108740121983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_13
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 136
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3495bd40dea388d80800000000000000
+      internalID: -8248277927865919165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 119
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63e850b78ddf95c0800000000000000
+      internalID: -4206399952091815057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_15
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 119
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fa73c11910752b0800000000000000
+      internalID: -5596002289229254828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_16
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 103
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8adc986cd8674430800000000000000
+      internalID: 3767094909175913103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_17
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 118
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d882e90c7c643b2e0800000000000000
+      internalID: -2111265976562603891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_18
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 103
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5afbb5b08efc05390800000000000000
+      internalID: -7831531156467368027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_19
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 118
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a82046a7b3281150800000000000000
+      internalID: 5843459788188428456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_20
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 103
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9172b8e0524d41520800000000000000
+      internalID: 2671993734560425753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_21
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 118
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b03f46f09553ab50800000000000000
+      internalID: 6603215559751315637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_22
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 103
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807043b2efcb1a050800000000000000
+      internalID: 5810132794117195528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_23
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 118
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a125269181f5abc20800000000000000
+      internalID: 3222993040446738970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_24
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 103
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b23b349adc78090800000000000000
+      internalID: -8032225283523007703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_25
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 119
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc7b83714b64f8e0800000000000000
+      internalID: -1660584433737302797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_26
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 103
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b421f48729af6520800000000000000
+      internalID: 2697560689017431220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 102
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee6b7be986219a00800000000000000
+      internalID: 761432185805434598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 85
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08f2e8fd82c94750800000000000000
+      internalID: 6289772269621409805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_29
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 85
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ebfab5b4fb59e40800000000000000
+      internalID: 5662642436869963350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_30
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 85
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a843b1ac81c2f860800000000000000
+      internalID: 7562319534060947625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_31
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 85
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de63b87da1d941690800000000000000
+      internalID: -7632302729875212563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_32
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 69
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4576b4513663770800000000000000
+      internalID: 8590162282366325956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_33
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 84
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ede874820cb51f0800000000000000
+      internalID: -1055038408456479192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_34
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 69
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b20ecbaf9aef8430800000000000000
+      internalID: 3787503783144981176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_35
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 84
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1912bdee11b3f8b0800000000000000
+      internalID: -5119553604995114722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_36
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 69
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3f9367c7481d640800000000000000
+      internalID: 5103005522881803198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_37
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 84
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4208b8413b82aa70800000000000000
+      internalID: 8836778462644011599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_38
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 69
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6751ee71f270250800000000000000
+      internalID: 5910744815772202729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_39
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 67
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e3a667c26193740800000000000000
+      internalID: 5132157630586437147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_40
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 68
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0924fcc817ba3f800800000000000000
+      internalID: 645047675826160272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_41
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 68
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2efb34c815860bfa0800000000000000
+      internalID: -5787010821716197406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_42
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 51
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c90e6eae43972d60800000000000000
+      internalID: 7865417240369039816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_43
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 51
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f534faf2ce88b8580800000000000000
+      internalID: -8823808496908680353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_44
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 50
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d1de40df154bfc0800000000000000
+      internalID: -3480066464899326676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_45
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 50
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a92652ea19713640800000000000000
+      internalID: 5057957012887185830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_46
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 50
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3813b8ba8c6ea3480800000000000000
+      internalID: -8918562362507972221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_47
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 50
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f976ae4903ee6aa0800000000000000
+      internalID: -6165741210709886480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_48
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 35
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fcf59964b9b46b50800000000000000
+      internalID: 6585592739639196913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_49
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 50
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0c537f969996370800000000000000
+      internalID: 8316346867314442428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_50
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 35
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0683c8691f81c0380800000000000000
+      internalID: -9003794129128507296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 33
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16c6fdd739a87fa0800000000000000
+      internalID: -5802702062454651363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_52
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 18
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1788ddea108e90270800000000000000
+      internalID: 8217354089040545905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_53
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 33
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d099abd11e50a10800000000000000
+      internalID: 1875152337670573360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_54
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 18
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18f005312af6e8a0800000000000000
+      internalID: -6276054010164086754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_55
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 33
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d2a53f07db1af70800000000000000
+      internalID: 9196840206884023566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_56
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 34
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55de7410d0d6c7af0800000000000000
+      internalID: -397322764491952811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_57
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 34
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346ed872cd1bc7120800000000000000
+      internalID: 2412999059478275651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_58
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 17
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c93ed64107dcf150800000000000000
+      internalID: 5907833211687156164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_59
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 17
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b9810566a32e1b0800000000000000
+      internalID: -5628872373154833546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_60
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 16
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd0a835d2d2946c0800000000000000
+      internalID: -4158743108201607740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_61
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 16
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe62935dedcee840800000000000000
+      internalID: 5255364234380996350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_62
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 16
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152b5a506ea48b040800000000000000
+      internalID: 4663559765939827281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CD-i - Dimo's Quest - Enemies - Green Blob_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d749d90018afdfd0800000000000000
+      internalID: -2314946896606967849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CD-i - Dimo's Quest - Enemies - Green Blob_0: -5531914901866045991
+      CD-i - Dimo's Quest - Enemies - Green Blob_1: -4541309586868403992
+      CD-i - Dimo's Quest - Enemies - Green Blob_10: 6173376641830527918
+      CD-i - Dimo's Quest - Enemies - Green Blob_11: -7822722415129407431
+      CD-i - Dimo's Quest - Enemies - Green Blob_12: -2540064108740121983
+      CD-i - Dimo's Quest - Enemies - Green Blob_13: -8248277927865919165
+      CD-i - Dimo's Quest - Enemies - Green Blob_14: -4206399952091815057
+      CD-i - Dimo's Quest - Enemies - Green Blob_15: -5596002289229254828
+      CD-i - Dimo's Quest - Enemies - Green Blob_16: 3767094909175913103
+      CD-i - Dimo's Quest - Enemies - Green Blob_17: -2111265976562603891
+      CD-i - Dimo's Quest - Enemies - Green Blob_18: -7831531156467368027
+      CD-i - Dimo's Quest - Enemies - Green Blob_19: 5843459788188428456
+      CD-i - Dimo's Quest - Enemies - Green Blob_2: -5974226428655466661
+      CD-i - Dimo's Quest - Enemies - Green Blob_20: 2671993734560425753
+      CD-i - Dimo's Quest - Enemies - Green Blob_21: 6603215559751315637
+      CD-i - Dimo's Quest - Enemies - Green Blob_22: 5810132794117195528
+      CD-i - Dimo's Quest - Enemies - Green Blob_23: 3222993040446738970
+      CD-i - Dimo's Quest - Enemies - Green Blob_24: -8032225283523007703
+      CD-i - Dimo's Quest - Enemies - Green Blob_25: -1660584433737302797
+      CD-i - Dimo's Quest - Enemies - Green Blob_26: 2697560689017431220
+      CD-i - Dimo's Quest - Enemies - Green Blob_27: 761432185805434598
+      CD-i - Dimo's Quest - Enemies - Green Blob_28: 6289772269621409805
+      CD-i - Dimo's Quest - Enemies - Green Blob_29: 5662642436869963350
+      CD-i - Dimo's Quest - Enemies - Green Blob_3: 9071287593661826572
+      CD-i - Dimo's Quest - Enemies - Green Blob_30: 7562319534060947625
+      CD-i - Dimo's Quest - Enemies - Green Blob_31: -7632302729875212563
+      CD-i - Dimo's Quest - Enemies - Green Blob_32: 8590162282366325956
+      CD-i - Dimo's Quest - Enemies - Green Blob_33: -1055038408456479192
+      CD-i - Dimo's Quest - Enemies - Green Blob_34: 3787503783144981176
+      CD-i - Dimo's Quest - Enemies - Green Blob_35: -5119553604995114722
+      CD-i - Dimo's Quest - Enemies - Green Blob_36: 5103005522881803198
+      CD-i - Dimo's Quest - Enemies - Green Blob_37: 8836778462644011599
+      CD-i - Dimo's Quest - Enemies - Green Blob_38: 5910744815772202729
+      CD-i - Dimo's Quest - Enemies - Green Blob_39: 5132157630586437147
+      CD-i - Dimo's Quest - Enemies - Green Blob_4: 3614807550944433977
+      CD-i - Dimo's Quest - Enemies - Green Blob_40: 645047675826160272
+      CD-i - Dimo's Quest - Enemies - Green Blob_41: -5787010821716197406
+      CD-i - Dimo's Quest - Enemies - Green Blob_42: 7865417240369039816
+      CD-i - Dimo's Quest - Enemies - Green Blob_43: -8823808496908680353
+      CD-i - Dimo's Quest - Enemies - Green Blob_44: -3480066464899326676
+      CD-i - Dimo's Quest - Enemies - Green Blob_45: 5057957012887185830
+      CD-i - Dimo's Quest - Enemies - Green Blob_46: -8918562362507972221
+      CD-i - Dimo's Quest - Enemies - Green Blob_47: -6165741210709886480
+      CD-i - Dimo's Quest - Enemies - Green Blob_48: 6585592739639196913
+      CD-i - Dimo's Quest - Enemies - Green Blob_49: 8316346867314442428
+      CD-i - Dimo's Quest - Enemies - Green Blob_5: -4007330908740427515
+      CD-i - Dimo's Quest - Enemies - Green Blob_50: -9003794129128507296
+      CD-i - Dimo's Quest - Enemies - Green Blob_51: -5802702062454651363
+      CD-i - Dimo's Quest - Enemies - Green Blob_52: 8217354089040545905
+      CD-i - Dimo's Quest - Enemies - Green Blob_53: 1875152337670573360
+      CD-i - Dimo's Quest - Enemies - Green Blob_54: -6276054010164086754
+      CD-i - Dimo's Quest - Enemies - Green Blob_55: 9196840206884023566
+      CD-i - Dimo's Quest - Enemies - Green Blob_56: -397322764491952811
+      CD-i - Dimo's Quest - Enemies - Green Blob_57: 2412999059478275651
+      CD-i - Dimo's Quest - Enemies - Green Blob_58: 5907833211687156164
+      CD-i - Dimo's Quest - Enemies - Green Blob_59: -5628872373154833546
+      CD-i - Dimo's Quest - Enemies - Green Blob_6: -7143323125192419904
+      CD-i - Dimo's Quest - Enemies - Green Blob_60: -4158743108201607740
+      CD-i - Dimo's Quest - Enemies - Green Blob_61: 5255364234380996350
+      CD-i - Dimo's Quest - Enemies - Green Blob_62: 4663559765939827281
+      CD-i - Dimo's Quest - Enemies - Green Blob_63: -2314946896606967849
+      CD-i - Dimo's Quest - Enemies - Green Blob_7: -2925686952737835893
+      CD-i - Dimo's Quest - Enemies - Green Blob_8: 2701422556873959205
+      CD-i - Dimo's Quest - Enemies - Green Blob_9: 7581255006907851413
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
