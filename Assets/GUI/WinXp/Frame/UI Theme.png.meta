@@ -1922,7 +1922,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UI Theme_70
+      name: top bar
       rect:
         serializedVersion: 2
         x: 83
@@ -1931,7 +1931,7 @@ TextureImporter:
         height: 28
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 5, y: 0, z: 5, w: 0}
       customData: 
       outline: []
       physicsShape: []
@@ -1944,7 +1944,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UI Theme_71
+      name: side bssr
       rect:
         serializedVersion: 2
         x: 221
@@ -1966,7 +1966,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UI Theme_72
+      name: bottom bar
       rect:
         serializedVersion: 2
         x: 229
@@ -4136,9 +4136,6 @@ TextureImporter:
       UI Theme_68: 6504964023901178935
       UI Theme_69: -5079214159605132104
       UI Theme_7: 3229791177344593652
-      UI Theme_70: -3399170489491495928
-      UI Theme_71: -3016532866242202438
-      UI Theme_72: -9116255894868721170
       UI Theme_73: -2067907051135577716
       UI Theme_74: 5382780562893652953
       UI Theme_75: -3544537864904722349
@@ -4164,11 +4161,14 @@ TextureImporter:
       UI Theme_98: 2039442239
       UI Theme_99: 965414573
       U_frame: 1932912799830468383
+      bottom bar: -9116255894868721170
       scroll: 5856660142594135136
+      side bssr: -3016532866242202438
       slider: -4244559429848633464
       timeButton: 2156267119604925467
       timeMaybe2: -4371474177170408130
       timeThing: -4487884102591328191
+      top bar: -3399170489491495928
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
