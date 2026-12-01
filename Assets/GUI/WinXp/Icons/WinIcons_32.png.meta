@@ -4716,7 +4716,7 @@ TextureImporter:
         x: 546
         y: 96
         width: 30
-        height: 59
+        height: 31
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -5180,7 +5180,7 @@ TextureImporter:
         width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5189,6 +5189,28 @@ TextureImporter:
       bones: []
       spriteID: cefdfe456ffeb45b0b42c1a46e93b757
       internalID: -1882549652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collectable CD
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 128
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 060808d5689644e9094ce4bdce938602
+      internalID: -302414774
       vertices: []
       indices: 
       edges: []
@@ -5207,6 +5229,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
+      Collectable CD: -302414774
       WinIcons_32_0: 6151109459583706907
       WinIcons_32_1: -3158797755112095633
       WinIcons_32_10: -5985121137247176722
