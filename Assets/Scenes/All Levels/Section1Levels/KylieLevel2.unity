@@ -1950,6 +1950,10 @@ PrefabInstance:
       value: Bar Wall
       objectReference: {fileID: 0}
     - target: {fileID: 8711674079973337287, guid: 15da74d6affd8440090bd627861c864b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.85625
+      objectReference: {fileID: 0}
+    - target: {fileID: 8711674079973337287, guid: 15da74d6affd8440090bd627861c864b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.33276
       objectReference: {fileID: 0}
