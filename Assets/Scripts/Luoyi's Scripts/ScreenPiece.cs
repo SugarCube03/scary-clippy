@@ -5,6 +5,8 @@ using UnityEngine;
 // Needs: BoxCollider2D with "Is Trigger" ticked
 public class ScreenPiece : MonoBehaviour, IPickable
 {
+    Vector3 startPosition;
+
     public string itemId = "key";                                  // added by Luoyi: used by KeySlot
     [SerializeField] private CollectibleDestination destination;   // added by Amber
 
@@ -15,12 +17,22 @@ public class ScreenPiece : MonoBehaviour, IPickable
         foreach (ICarryReaction r in GetComponents<ICarryReaction>()) r.OnPickedUp();
     }
 
+    void Start()
+    {
+        startPosition = transform.position;
+    }
 
+    public void ReturnToStart()
+    {
+        transform.SetParent(null);
+        transform.position = startPosition;
+        foreach (ICarryReaction r in GetComponents<ICarryReaction>()) r.OnPutDown();
+    }
 
     public void PutDown()
     {
         transform.position = transform.parent.position;      // drop where Clippy is
-        transform.SetParent(null);   
+        transform.SetParent(null);
         foreach (ICarryReaction r in GetComponents<ICarryReaction>()) r.OnPutDown();                        // stop following
 
         // added by Amber

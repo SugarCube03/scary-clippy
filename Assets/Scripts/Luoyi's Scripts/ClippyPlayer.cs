@@ -15,6 +15,7 @@ public interface IPickable
 {
     void PickUp(Transform player);
     void PutDown();
+    void ReturnToStart();
 }
 
 // AI disclosure: the wall jump system (wallJumpTimer, wallGraceTimer, lastTouchedWall,
@@ -131,6 +132,13 @@ public class ClippyPlayer : MonoBehaviour
     public void Die()
     {
         Debug.Log("Clippy died");
+
+        if (heldItem != null)
+        {
+            heldItem.ReturnToStart();
+            heldItem = null;
+        }
+
         transform.position = startPosition;
         rb.linearVelocity = Vector2.zero;   // stop all movement
     }
