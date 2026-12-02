@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// A wall that keeps appearing and disappearing.
+// A wall that keeps appearing and disappearing
 public class TimedWall : MonoBehaviour
 {
     public float showTime = 2f;   // seconds the wall stays visible

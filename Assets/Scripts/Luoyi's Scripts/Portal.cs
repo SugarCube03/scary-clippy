@@ -1,8 +1,8 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-// Touch this to go to the next level.
-// Leave "Next Scene" empty to go to the next scene in the Build Profiles list.
+// Touch this to go to the next level
+// Leave Next Scene empty to go to the next scene in the Build Profiles list
 public class Portal : MonoBehaviour
 {
     public string nextScene = "";
