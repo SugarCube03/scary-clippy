@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 // Interfaces
-// Any object that wants to work with Clippy implements one of these.
+// Any object that wants to work with Clippy implements one of these
 
 // Things you press E to interact with, like pop-ups, buttons
 public interface IInteractable
@@ -15,11 +15,12 @@ public interface IPickable
 {
     void PickUp(Transform player);
     void PutDown();
+    void ReturnToStart();
 }
 
 // AI disclosure: the wall jump system (wallJumpTimer, wallGraceTimer, lastTouchedWall,
-// WallSide and the wall jump branch in Update) was rewritten with AI help at my
-// teammate's request. Level of ownership: generated but reviewed and understood.
+// WallSide and the wall jump branch in Update) was rewritten with AI help 
+// Level of ownership: generated but reviewed and understood
 public class ClippyPlayer : MonoBehaviour
 {
     public float moveSpeed = 5f;
@@ -27,17 +28,17 @@ public class ClippyPlayer : MonoBehaviour
     public float interactRange = 1f;
     public float wallJumpPush = 6f;     // how hard a wall jump pushes Clippy sideways
     public float wallJumpTime = 0.2f;   // how long left/right keys are ignored after a wall jump
-    public float wallGraceTime = 0.15f; // how long Clippy still "remembers" a wall after leaving it
+    public float wallGraceTime = 0.15f; // how long Clippy still remember a wall after leaving it
     public float deathHeight = -10f;   // falling below this Y position kills Clippy
     public LayerMask groundLayer;
-    public LayerMask wallLayer;         // walls Clippy can jump off
+    public LayerMask wallLayer;         // walls Clippy can jump 
 
     Rigidbody2D rb;
     float wallJumpTimer;     // counts down after a wall jump
     float wallGraceTimer;    // counts down after leaving a wall
     int lastTouchedWall;     // side of the last wall touched: -1 = left, 1 = right
-    IPickable heldItem;      // what Clippy is holding right now (null = nothing)
-    Vector3 startPosition;   // where Clippy respawns after dying
+    IPickable heldItem;      // what Clippy is holding right now, if null = nothing
+    Vector3 startPosition;   // the start position
 
     void Start()
     {
@@ -50,7 +51,7 @@ public class ClippyPlayer : MonoBehaviour
         Keyboard kb = Keyboard.current;
         if (kb == null) return;
 
-        // Fell off the screen?
+        // Fell off the screen clippy will die
         if (transform.position.y < deathHeight)
         {
             Die();
@@ -69,8 +70,8 @@ public class ClippyPlayer : MonoBehaviour
             wallGraceTimer -= Time.deltaTime;
         }
 
-        // Move left / right
-        // (skipped for a moment after a wall jump, so the sideways push isn't cancelled)
+        // Move left or right
+        // skipped for a moment after a wall jump, so the sideways push isn't cancelled
         float x = 0f;
         if (kb.aKey.isPressed) x = -1f;
         if (kb.dKey.isPressed) x = 1f;
@@ -108,8 +109,8 @@ public class ClippyPlayer : MonoBehaviour
         }
     }
 
-    // I use BoxCast instead of Raycast because during testing Clippy sometimes couldn't jump.
-    // A Raycast can't detect the ground when Clippy is only partly standing on it.
+    // I use BoxCast instead of Raycast because during testing Clippy sometimes couldn't jump
+    // A Raycast can't detect the ground when Clippy is only partly standing on it
     bool IsOnGround()
     {
         Bounds b = GetComponent<Collider2D>().bounds;
@@ -127,17 +128,24 @@ public class ClippyPlayer : MonoBehaviour
         return 0;
     }
 
-    // Called by glitches and traps. Sends Clippy back to the start.
+    // Called by glitches and traps. Sends Clippy to the start point
     public void Die()
     {
         Debug.Log("Clippy died");
+
+        if (heldItem != null)
+        {
+            heldItem.ReturnToStart();
+            heldItem = null;
+        }
+
         transform.position = startPosition;
         rb.linearVelocity = Vector2.zero;   // stop all movement
     }
 
     void PressE()
     {
-        // if holding something， put it down.
+        // if holding something， put it down
         if (heldItem != null)
         {
             heldItem.PutDown();
@@ -145,7 +153,7 @@ public class ClippyPlayer : MonoBehaviour
             return;
         }
 
-        // Otherwise look at everything inside a circle around Clippy.
+        // Otherwise look at everything inside a circle around Clippy
         Collider2D[] nearby = Physics2D.OverlapCircleAll(transform.position, interactRange);
         foreach (Collider2D thing in nearby)
         {
