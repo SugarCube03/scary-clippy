@@ -8,13 +8,9 @@ public class TimedWall : MonoBehaviour
 
     float timer;
     bool isShown = true;
-    Collider2D col;
-    SpriteRenderer sr;
 
     void Start()
     {
-        col = GetComponent<Collider2D>();
-        sr = GetComponent<SpriteRenderer>();
         timer = showTime;
     }
 
@@ -24,9 +20,11 @@ public class TimedWall : MonoBehaviour
 
         if (timer <= 0f)
         {
-            isShown = !isShown;                        // flip: shown -> hidden, hidden -> shown
-            col.enabled = isShown;                     // turn collision on / off
-            sr.enabled = isShown;                      // turn the picture on / off
+            isShown = !isShown;
+
+            foreach (SpriteRenderer r in GetComponentsInChildren<SpriteRenderer>()) r.enabled = isShown;
+            foreach (Collider2D c in GetComponentsInChildren<Collider2D>()) c.enabled = isShown;
+
             timer = isShown ? showTime : hideTime;     // restart the countdown
         }
     }

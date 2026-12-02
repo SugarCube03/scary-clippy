@@ -80,7 +80,7 @@ public class ClippyPlayer : MonoBehaviour
             rb.linearVelocity = new Vector2(x * moveSpeed, rb.linearVelocity.y);
         }
 
-        
+
         // Two types of jump
         // Normal jump: on the ground 
         // Wall jump: hold the direction pointing away from the wall + in the air
