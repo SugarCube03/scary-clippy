@@ -6,7 +6,6 @@ public class CloseButton : MonoBehaviour, IInteractable
 {
     public void Interact()
     {
-
         transform.parent.gameObject.SetActive(false);
 
         LevelManager levelManager = FindFirstObjectByType<LevelManager>();
