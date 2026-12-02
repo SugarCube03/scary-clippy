@@ -18,22 +18,18 @@ public class FileTwoPhase : LevelPhase
     
 
     [Header("The crossing")]
-    [Tooltip("Invisible zone the player must cross while carrying file 2.")]
     [SerializeField] private OneShotTrigger crossing;
-    [Tooltip("Empty object marking where the trash moves to.")]
     [SerializeField] private Transform trashSpotB;
 
-    public override IEnumerator RunPhase()
+    public override IEnumerator RunSection()
     {
-        Reveal(file2, crossing.gameObject);
-        Reveal(ScrollWall);
-
+        Reveal(file2, crossing.gameObject,ScrollWall);
+      
         yield return new WaitUntil(() => crossing.isUsed());
 
 
         Hide(crossing.gameObject);
-        Reveal(platforms);
-        Reveal(MenuWall);
+        Reveal(platforms, MenuWall);
         
         trash.transform.position = trashSpotB.position;   
 

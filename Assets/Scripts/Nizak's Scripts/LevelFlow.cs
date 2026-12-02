@@ -11,9 +11,6 @@ public class LevelFlow : MonoBehaviour
     [Header("Testing")]
     [SerializeField] private int startAtPhase = 0;
 
-    [Header("Events")]
-    [SerializeField] private UnityEvent onLevelComplete;
-
     void Start()
     {
         for(int i = 1; i<phases.Length; i++)
@@ -28,10 +25,9 @@ public class LevelFlow : MonoBehaviour
         for (int i = startAtPhase; i < phases.Length; i++)
         {
             Debug.Log("Phase " + i + " started: " + phases[i].name);
-            yield return phases[i].RunPhase();   // wait here until this phase finishes
+            yield return phases[i].RunSection();   // wait here until this phase finishes
         }
 
         Debug.Log("Level complete");
-        onLevelComplete.Invoke();
     }
 }

@@ -4,7 +4,7 @@ using System.Collections;
 public abstract class LevelPhase : MonoBehaviour
 {
     // Every phase must say what it does and when it's finished
-    public abstract IEnumerator RunPhase();
+    public abstract IEnumerator RunSection();
     [SerializeField] private Transform contentParent; //transfrom use dso we can get its children, game object cant
 
     public void HideAll()
