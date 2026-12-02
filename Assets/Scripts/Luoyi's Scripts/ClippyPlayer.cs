@@ -1,32 +1,25 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-// ---------------------------------------------------------------
 // Interfaces
 // Any object that wants to work with Clippy implements one of these.
-// ---------------------------------------------------------------
 
-// Things you press E on (pop-ups, buttons...)
+// Things you press E to interact with, like pop-ups, buttons
 public interface IInteractable
 {
     void Interact();
 }
 
-// Things you can pick up and put down (screen pieces...)
+// Things you can pick up and put down, like screen pieces
 public interface IPickable
 {
     void PickUp(Transform player);
     void PutDown();
 }
 
-// ---------------------------------------------------------------
-// Clippy
-// Controls: A/D = move, Space = jump,
-//           Space while holding away from a wall = wall jump,
-//           E = pick up / put down / interact
-// Needs: Rigidbody2D + BoxCollider2D on the same object
-// ---------------------------------------------------------------
-
+// AI disclosure: the wall jump system (wallJumpTimer, wallGraceTimer, lastTouchedWall,
+// WallSide and the wall jump branch in Update) was rewritten with AI help at my
+// teammate's request. Level of ownership: generated but reviewed and understood.
 public class ClippyPlayer : MonoBehaviour
 {
     public float moveSpeed = 5f;
@@ -76,8 +69,8 @@ public class ClippyPlayer : MonoBehaviour
             wallGraceTimer -= Time.deltaTime;
         }
 
-        // 1. Move left / right
-        //    (skipped for a moment after a wall jump, so the sideways push isn't cancelled)
+        // Move left / right
+        // (skipped for a moment after a wall jump, so the sideways push isn't cancelled)
         float x = 0f;
         if (kb.aKey.isPressed) x = -1f;
         if (kb.dKey.isPressed) x = 1f;
@@ -87,7 +80,10 @@ public class ClippyPlayer : MonoBehaviour
             rb.linearVelocity = new Vector2(x * moveSpeed, rb.linearVelocity.y);
         }
 
-        // 2. Jump: normal jump on the ground, wall jump (holding away from the wall) in the air
+        
+        // Two types of jump
+        // Normal jump: on the ground 
+        // Wall jump: hold the direction pointing away from the wall + in the air
         if (kb.spaceKey.wasPressedThisFrame)
         {
             if (IsOnGround())
@@ -95,6 +91,7 @@ public class ClippyPlayer : MonoBehaviour
                 // Normal jump: straight up
                 rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
             }
+            //press the direction key that is away from the direction of wall
             else if (wallGraceTimer > 0f && x == -lastTouchedWall)
             {
                 // Wall jump: up, and away from the wall
@@ -104,23 +101,24 @@ public class ClippyPlayer : MonoBehaviour
             }
         }
 
-        // 3. Press E
+        // Press E
         if (kb.eKey.wasPressedThisFrame)
         {
             PressE();
         }
     }
 
-    // Check a thin box under Clippy's feet. If it touches the ground layer, we are on the ground.
+    // I use BoxCast instead of Raycast because during testing Clippy sometimes couldn't jump.
+    // A Raycast can't detect the ground when Clippy is only partly standing on it.
     bool IsOnGround()
     {
         Bounds b = GetComponent<Collider2D>().bounds;
         Vector2 feet = new Vector2(b.center.x, b.min.y);         // bottom middle of Clippy
-        Vector2 size = new Vector2(b.size.x * 0.9f, 0.1f);       // almost as wide as Clippy, very thin
+        Vector2 size = new Vector2(b.size.x * 0.9f, 0.1f);       // almost as wide as Clippy
         return Physics2D.BoxCast(feet, size, 0f, Vector2.down, 0.05f, groundLayer);
     }
 
-    // Same idea, sideways. Returns -1 = wall on the left, 1 = wall on the right, 0 = no wall.
+    // Checks for a wall on either side. Returns -1 = left, 1 = right, 0 = none
     int WallSide()
     {
         float distance = GetComponent<Collider2D>().bounds.extents.x + 0.1f;
@@ -139,7 +137,7 @@ public class ClippyPlayer : MonoBehaviour
 
     void PressE()
     {
-        // Holding something? Put it down.
+        // if holding something， put it down.
         if (heldItem != null)
         {
             heldItem.PutDown();
