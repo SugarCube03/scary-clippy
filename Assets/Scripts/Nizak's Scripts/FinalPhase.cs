@@ -9,27 +9,16 @@ using System.Collections;
 public class Finalphase : LevelPhase
 {
     [Header("Scene objects")]
-    [SerializeField] private GameObject file2;
-    [SerializeField] private DropZone target;
     [SerializeField] private GameObject platforms;
     [SerializeField] private GameObject MenuWall;
     [SerializeField] private GameObject glitches;
+     [SerializeField] private OneShotTrigger finalTarget;
     
-
-    [Header("The crossing")]
-    [Tooltip("Invisible zone the player must cross while carrying file 2.")]
-    [SerializeField] private OneShotTrigger crossing;
-    [Tooltip("Empty object marking where the trash moves to.")]
-    [SerializeField] private Transform trashSpotB;
 
     public override IEnumerator RunPhase()
     {
-        
-
-        Reveal(platforms);
-        Reveal(MenuWall);
-        yield return new WaitUntil(() => crossing.isUsed());
-        
+        Reveal(platforms,MenuWall,glitches,finalTarget.gameObject);
+        yield return new WaitUntil(()=>finalTarget.isUsed());
         
     }
 }

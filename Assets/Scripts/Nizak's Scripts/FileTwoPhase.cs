@@ -25,15 +25,13 @@ public class FileTwoPhase : LevelPhase
 
     public override IEnumerator RunPhase()
     {
-        Reveal(file2, crossing.gameObject);
-        Reveal(ScrollWall);
-
+        Reveal(file2, crossing.gameObject,ScrollWall);
+      
         yield return new WaitUntil(() => crossing.isUsed());
 
 
         Hide(crossing.gameObject);
-        Reveal(platforms);
-        Reveal(MenuWall);
+        Reveal(platforms, MenuWall);
         
         trash.transform.position = trashSpotB.position;   
 

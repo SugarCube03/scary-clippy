@@ -1629,6 +1629,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2ccd31cda405b4704ad3727ad424920d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScreenPiece
+  itemId: key
   destination: {fileID: 0}
 --- !u!212 &962082456
 SpriteRenderer:
@@ -2747,6 +2748,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2ccd31cda405b4704ad3727ad424920d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScreenPiece
+  itemId: key
   destination: {fileID: 0}
 --- !u!212 &1873090024
 SpriteRenderer:
@@ -2838,7 +2840,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!212 &2112504636
 SpriteRenderer:
   serializedVersion: 2
