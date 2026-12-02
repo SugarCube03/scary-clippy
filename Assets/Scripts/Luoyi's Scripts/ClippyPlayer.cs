@@ -1,6 +1,5 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.SceneManagement;
 
 // Interfaces
 // Any object that wants to work with Clippy implements one of these.
@@ -132,7 +131,8 @@ public class ClippyPlayer : MonoBehaviour
     public void Die()
     {
         Debug.Log("Clippy died");
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        transform.position = startPosition;
+        rb.linearVelocity = Vector2.zero;   // stop all movement
     }
 
     void PressE()
