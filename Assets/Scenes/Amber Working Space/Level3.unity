@@ -190,6 +190,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5660630683872925498, guid: 59fd4f6475a074d2fbb961c544f071a0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2120294565}
+    - targetCorrespondingSourceObject: {fileID: 1936728971426258180, guid: 59fd4f6475a074d2fbb961c544f071a0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1547765395}
   m_SourcePrefab: {fileID: 100100000, guid: 59fd4f6475a074d2fbb961c544f071a0, type: 3}
 --- !u!1 &138309757
 GameObject:
@@ -2702,6 +2705,25 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1547765390 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1936728971426258180, guid: 59fd4f6475a074d2fbb961c544f071a0, type: 3}
+  m_PrefabInstance: {fileID: 56534929}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1547765395
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1547765390}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c82f4d44e20a483ca4616b99bb2d430, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TimedWall
+  showTime: 2
+  hideTime: 2
 --- !u!1001 &1574060472
 PrefabInstance:
   m_ObjectHideFlags: 0
