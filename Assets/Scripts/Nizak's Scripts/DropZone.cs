@@ -65,5 +65,9 @@ public class DropZone : MonoBehaviour
     return hasAccepted;
     }
 
+    public void MoveDropZone(Transform newSpot)
+    {
+        transform.position = newSpot.position;
+    }
 
 }
