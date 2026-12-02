@@ -179,6 +179,22 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: -0.06
       objectReference: {fileID: 0}
+    - target: {fileID: 4186722475612627984, guid: 59fd4f6475a074d2fbb961c544f071a0, type: 3}
+      propertyPath: m_Size.x
+      value: 0.54834026
+      objectReference: {fileID: 0}
+    - target: {fileID: 4186722475612627984, guid: 59fd4f6475a074d2fbb961c544f071a0, type: 3}
+      propertyPath: m_Size.y
+      value: 3.0245185
+      objectReference: {fileID: 0}
+    - target: {fileID: 4186722475612627984, guid: 59fd4f6475a074d2fbb961c544f071a0, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.0064265574
+      objectReference: {fileID: 0}
+    - target: {fileID: 4186722475612627984, guid: 59fd4f6475a074d2fbb961c544f071a0, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.087479495
+      objectReference: {fileID: 0}
     - target: {fileID: 5660630683872925498, guid: 59fd4f6475a074d2fbb961c544f071a0, type: 3}
       propertyPath: m_Name
       value: Glitch (3)
@@ -1109,7 +1125,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.0025861263, y: 0.060446292}
+  m_Offset: {x: 0.0025861263, y: 0.0791029}
   m_SpriteTilingProperty:
     border: {x: 0.033333335, y: 0.033333335, z: 0.033333335, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -1119,7 +1135,7 @@ BoxCollider2D:
     drawMode: 1
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.232544, y: 1.1286697}
+  m_Size: {x: 0.232544, y: 1.688369}
   m_EdgeRadius: 0
 --- !u!212 &713508294
 SpriteRenderer:
@@ -1264,8 +1280,20 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7489057446862085242, guid: ac2d415ee25224b69871d7dc5401e842, type: 3}
+      propertyPath: m_Size.x
+      value: 0.21776406
+      objectReference: {fileID: 0}
+    - target: {fileID: 7489057446862085242, guid: ac2d415ee25224b69871d7dc5401e842, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.0010933802
+      objectReference: {fileID: 0}
+    - target: {fileID: 7489057446862085242, guid: ac2d415ee25224b69871d7dc5401e842, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.000000014901161
+      objectReference: {fileID: 0}
+    - target: {fileID: 7489057446862085242, guid: ac2d415ee25224b69871d7dc5401e842, type: 3}
       propertyPath: m_SpriteTilingProperty.newSize.x
-      value: 0.10723157
+      value: 0.22080229
       objectReference: {fileID: 0}
     - target: {fileID: 7489057446862085242, guid: ac2d415ee25224b69871d7dc5401e842, type: 3}
       propertyPath: m_SpriteTilingProperty.newSize.y
@@ -1326,7 +1354,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TimedWall
   showTime: 1
-  hideTime: 2
+  hideTime: 1
 --- !u!1001 &936742830
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3552,6 +3580,25 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 4.2893033, y: 1}
   m_EdgeRadius: 0
+--- !u!1 &1835052974 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5660630683872925498, guid: 59fd4f6475a074d2fbb961c544f071a0, type: 3}
+  m_PrefabInstance: {fileID: 1877697711}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1835052978
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1835052974}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c82f4d44e20a483ca4616b99bb2d430, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TimedWall
+  showTime: 0.5
+  hideTime: 1
 --- !u!1 &1846028251
 GameObject:
   m_ObjectHideFlags: 0
@@ -3698,7 +3745,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5660630683872925498, guid: 59fd4f6475a074d2fbb961c544f071a0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1835052978}
   m_SourcePrefab: {fileID: 100100000, guid: 59fd4f6475a074d2fbb961c544f071a0, type: 3}
 --- !u!1001 &2009802700
 PrefabInstance:
@@ -3903,8 +3953,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c82f4d44e20a483ca4616b99bb2d430, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TimedWall
-  showTime: 2
-  hideTime: 2
+  showTime: 0.5
+  hideTime: 1
 --- !u!1001 &8231323478606042045
 PrefabInstance:
   m_ObjectHideFlags: 0
