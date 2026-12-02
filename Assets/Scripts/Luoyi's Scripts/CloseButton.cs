@@ -1,11 +1,12 @@
 using UnityEngine;
 
-// Press E near this button to close the window it belongs to (its parent).
-// Closing a window counts as one objective for the LevelManager.
+// Closes the parent window when the player interacts with this button
+// then notifies LevelManager that an objective is complete
 public class CloseButton : MonoBehaviour, IInteractable
 {
     public void Interact()
     {
+
         transform.parent.gameObject.SetActive(false);
 
         LevelManager levelManager = FindFirstObjectByType<LevelManager>();

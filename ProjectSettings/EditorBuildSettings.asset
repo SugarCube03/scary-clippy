@@ -14,6 +14,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scripts/Luoyi's Scripts/TestScenes/LuoyiTestLevel1.unity
     guid: 42c3fcd1d04f7400d92253adf7ca3a59
+  - enabled: 1
+    path: Assets/Scripts/Luoyi's Scripts/TestScenes/LuoyiTestLevel2.unity
+    guid: f7361c6d3afef45bc97d46e306683337
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
