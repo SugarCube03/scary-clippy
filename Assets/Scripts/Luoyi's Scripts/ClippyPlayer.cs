@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 // Interfaces
 // Any object that wants to work with Clippy implements one of these.
@@ -80,7 +81,7 @@ public class ClippyPlayer : MonoBehaviour
             rb.linearVelocity = new Vector2(x * moveSpeed, rb.linearVelocity.y);
         }
 
-        
+
         // Two types of jump
         // Normal jump: on the ground 
         // Wall jump: hold the direction pointing away from the wall + in the air
@@ -131,8 +132,7 @@ public class ClippyPlayer : MonoBehaviour
     public void Die()
     {
         Debug.Log("Clippy died");
-        transform.position = startPosition;
-        rb.linearVelocity = Vector2.zero;   // stop all movement
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
     void PressE()
