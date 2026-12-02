@@ -6,7 +6,6 @@ using UnityEngine;
 public class ScreenPiece : MonoBehaviour, IPickable
 {
     public string itemId = "key";                                  // added by Luoyi: used by KeySlot
-    [SerializeField] private bool hideOnDistination = false;
     [SerializeField] private CollectibleDestination destination;   // added by Amber
 
     public void PickUp(Transform player)
@@ -15,6 +14,8 @@ public class ScreenPiece : MonoBehaviour, IPickable
         transform.localPosition = new Vector3(0f, 1f, 0f);   // sit on Clippy's head
         foreach (ICarryReaction r in GetComponents<ICarryReaction>()) r.OnPickedUp();
     }
+
+
 
     public void PutDown()
     {

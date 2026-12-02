@@ -18,7 +18,7 @@ MonoBehaviour:
     m_Value: 5
   intensity:
     m_OverrideState: 1
-    m_Value: 0.658
+    m_Value: 0.35
   response:
     m_OverrideState: 1
     m_Value: 0.466
@@ -65,7 +65,7 @@ MonoBehaviour:
     m_Value: 0.157
   smoothness:
     m_OverrideState: 1
-    m_Value: 0.921
+    m_Value: 0.795
   rounded:
     m_OverrideState: 1
     m_Value: 1
@@ -84,4 +84,4 @@ MonoBehaviour:
   active: 1
   intensity:
     m_OverrideState: 1
-    m_Value: 1
+    m_Value: 0

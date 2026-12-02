@@ -3085,12 +3085,12 @@ TextureImporter:
       name: WinIcons_32_108
       rect:
         serializedVersion: 2
-        x: 703
-        y: 352
-        width: 33
-        height: 97
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 678
+        y: 284
+        width: 15
+        height: 62
+      alignment: 9
+      pivot: {x: 0.2502075, y: 1.2079414}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3327,8 +3327,8 @@ TextureImporter:
       name: WinIcons_32_119
       rect:
         serializedVersion: 2
-        x: 575
-        y: 303
+        x: 497
+        y: 267
         width: 129
         height: 114
       alignment: 0
@@ -4295,10 +4295,10 @@ TextureImporter:
       name: WinIcons_32_163
       rect:
         serializedVersion: 2
-        x: 158
-        y: 95
-        width: 387
-        height: 131
+        x: 174
+        y: 71
+        width: 327
+        height: 108
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4471,9 +4471,9 @@ TextureImporter:
       name: WinIcons_32_171
       rect:
         serializedVersion: 2
-        x: 543
+        x: 544
         y: 162
-        width: 34
+        width: 33
         height: 27
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -5202,7 +5202,7 @@ TextureImporter:
         width: 26
         height: 26
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5211,6 +5211,94 @@ TextureImporter:
       bones: []
       spriteID: 060808d5689644e9094ce4bdce938602
       internalID: -302414774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: key_32
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 160
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7b65c3ec7d4542a9bfa3f1a7fc57799
+      internalID: 623332504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WinIcons_32_178
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 365
+        width: 17
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85c28dd8ead554f0fac64c45de86f623
+      internalID: 1293751248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lock_32
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 353
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c1cd6e3417ae436898064af07715925
+      internalID: -718281873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lock_Bright_32
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 353
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01267e282b405424a867ea9f70b7d431
+      internalID: -1182240841
       vertices: []
       indices: 
       edges: []
@@ -5230,6 +5318,8 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       Collectable CD: -302414774
+      Lock_32: -718281873
+      Lock_Bright_32: -1182240841
       WinIcons_32_0: 6151109459583706907
       WinIcons_32_1: -3158797755112095633
       WinIcons_32_10: -5985121137247176722
@@ -5318,6 +5408,7 @@ TextureImporter:
       WinIcons_32_175: -3870297376988503646
       WinIcons_32_176: -7520804439785496437
       WinIcons_32_177: -4338134023762388663
+      WinIcons_32_178: 1293751248
       WinIcons_32_179: -2886279201535189941
       WinIcons_32_18: 3830592559822444650
       WinIcons_32_180: -2405972395253716184
@@ -5433,6 +5524,7 @@ TextureImporter:
       WinIcons_32_98: 7666752184704655554
       WinIcons_32_99: -8212717908592885905
       bin32: 5118942669097433711
+      key_32: 623332504
       shredded_32: -1882549652
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
