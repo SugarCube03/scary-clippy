@@ -7,7 +7,7 @@ public class FileOnePhase : LevelPhase
     [SerializeField] private GameObject fileOne;
     [SerializeField] private DropZone trash;
 
-    public override IEnumerator RunPhase()
+    public override IEnumerator RunSection()
     {
         Reveal(fileOne);
         yield return WaitForDrop(trash);
