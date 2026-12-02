@@ -1944,7 +1944,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: side bssr
+      name: side bar
       rect:
         serializedVersion: 2
         x: 221
@@ -3989,6 +3989,28 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: UI Theme_21
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 632
+        width: 1
+        height: 2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4124ae1184cd94ebc8eb9eed56d7a660
+      internalID: -468305547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -4087,6 +4109,7 @@ TextureImporter:
       UI Theme_19: -6859505439236420590
       UI Theme_2: -5464095974159046562
       UI Theme_20: -3228547066860142752
+      UI Theme_21: -468305547
       UI Theme_22: 8534228718970992208
       UI Theme_23: -1991768311933831752
       UI Theme_24: -8648679273775207007
@@ -4163,7 +4186,7 @@ TextureImporter:
       U_frame: 1932912799830468383
       bottom bar: -9116255894868721170
       scroll: 5856660142594135136
-      side bssr: -3016532866242202438
+      side bar: -3016532866242202438
       slider: -4244559429848633464
       timeButton: 2156267119604925467
       timeMaybe2: -4371474177170408130
