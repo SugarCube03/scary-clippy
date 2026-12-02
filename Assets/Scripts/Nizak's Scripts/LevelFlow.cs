@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.Events;
 using System.Collections;
+using Unity.VisualScripting;
 
 
 public class LevelFlow : MonoBehaviour
@@ -11,8 +12,14 @@ public class LevelFlow : MonoBehaviour
     [Header("Testing")]
     [SerializeField] private int startAtPhase = 0;
 
+    
+    [SerializeField] private Portal levelPortal;
+
+    GameObject portalObject;
     void Start()
     {
+        portalObject = levelPortal.gameObject;
+        portalObject.SetActive(false);
         for(int i = 1; i<phases.Length; i++)
         {
             phases[i].HideAll();
@@ -29,5 +36,7 @@ public class LevelFlow : MonoBehaviour
         }
 
         Debug.Log("Level complete");
+        GameObject portalObject = levelPortal.gameObject;
+        portalObject.SetActive(true);
     }
 }
