@@ -39,6 +39,7 @@ public class ClippyPlayer : MonoBehaviour
     int lastTouchedWall;     // side of the last wall touched: -1 = left, 1 = right
     IPickable heldItem;      // what Clippy is holding right now (null = nothing)
     Vector3 startPosition;   // where Clippy respawns after dying
+    Transform checkpointSpawn; // where Clippy will respawn later
 
     void Start()
     {
@@ -139,7 +140,16 @@ public class ClippyPlayer : MonoBehaviour
             heldItem = null;
         }
 
-        transform.position = startPosition;
+        // condition for if there are checkpoints 
+        if (checkpointSpawn != null)
+        {
+            transform.position = checkpointSpawn.position;
+        }
+        else
+        {
+            transform.position = startPosition;
+        }
+
         rb.linearVelocity = Vector2.zero;   // stop all movement
     }
 
@@ -172,5 +182,10 @@ public class ClippyPlayer : MonoBehaviour
                 return;
             }
         }
+    }
+
+    public void SetCheckpoint(Transform spawn)
+    {
+        checkpointSpawn = spawn;
     }
 }
