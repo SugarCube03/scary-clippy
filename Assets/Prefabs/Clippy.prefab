@@ -180,7 +180,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClippyPlayer
   moveSpeed: 7
-  jumpForce: 13
+  jumpForce: 12
   interactRange: 1
   wallJumpPush: 6
   wallJumpTime: 0.2
