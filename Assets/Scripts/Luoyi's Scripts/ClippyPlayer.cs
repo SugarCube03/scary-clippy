@@ -37,13 +37,13 @@ public class ClippyPlayer : MonoBehaviour
     float wallJumpTimer;     // counts down after a wall jump
     float wallGraceTimer;    // counts down after leaving a wall
     int lastTouchedWall;     // side of the last wall touched: -1 = left, 1 = right
-    IPickable heldItem;      // what Clippy is holding right now, if null = nothing
-    Vector3 startPosition;   // the start position
+    IPickable heldItem;      // what Clippy is holding right now (null = nothing)
+    Vector3 spawnPosition;   // where Clippy respawns after dying
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-        startPosition = transform.position;
+        spawnPosition = transform.position;
     }
 
     void Update()
@@ -139,7 +139,7 @@ public class ClippyPlayer : MonoBehaviour
             heldItem = null;
         }
 
-        transform.position = startPosition;
+        transform.position = spawnPosition;
         rb.linearVelocity = Vector2.zero;   // stop all movement
     }
 
@@ -172,5 +172,10 @@ public class ClippyPlayer : MonoBehaviour
                 return;
             }
         }
+    }
+
+    public void ChangeSpawnPoint(Transform newSpawnPoint)
+    {
+        spawnPosition = newSpawnPoint.position;
     }
 }
