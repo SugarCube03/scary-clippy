@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections;
+using Unity.VisualScripting;
 
 /// <summary>
 /// Phase 2: a glitch brings a second file. The player carries it toward the trash,
@@ -15,25 +16,30 @@ public class FileTwoPhase : LevelPhase
 
     [SerializeField] private GameObject ScrollWall;
     [SerializeField] private GameObject MenuWall;
-    
+
 
     [Header("The crossing")]
     [SerializeField] private OneShotTrigger crossing;
     [SerializeField] private Transform trashSpotB;
 
+    [Header("Respawn")]
+    [SerializeField] private ClippyPlayer clippy;
+    [SerializeField] private Transform spawnSpotB;
+
     public override IEnumerator RunSection()
     {
-        Reveal(file2, crossing.gameObject,ScrollWall);
-      
+        Reveal(file2, crossing.gameObject, ScrollWall);
+
         yield return new WaitUntil(() => crossing.isUsed());
 
 
         Hide(crossing.gameObject);
         Reveal(platforms, MenuWall);
-        
-        trash.transform.position = trashSpotB.position;   
+
+        trash.transform.position = trashSpotB.position;
+        clippy.ChangeSpawnPoint(spawnSpotB);
 
         yield return WaitForDrop(trash);
-        
+
     }
 }
