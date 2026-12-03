@@ -28,9 +28,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6711438275883326354}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -7.48, y: -3.54, z: 0}
-  m_LocalScale: {x: 0.5056, y: 0.5056, z: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 7.64, y: 2.07, z: 0}
+  m_LocalScale: {x: 0.994326, y: 1.0258535, z: 1.0398}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -84,8 +84,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 0.82456523, b: 0.08962262, a: 1}
+  m_Sprite: {fileID: -2840921405790785412, guid: 9517984127b68cb479a4973cac1ca793, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -109,7 +109,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 3.5
+  m_GravityScale: 3
   m_Material: {fileID: 6200000, guid: ee9a9e2a8408b4b8585f85f612c5ce8c, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
@@ -155,17 +155,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.007144049, y: 0.020772636}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    oldSize: {x: 0.6, y: 0.53333336}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.64280987, y: 0.612242}
   m_EdgeRadius: 0
 --- !u!114 &7810076079777602185
 MonoBehaviour:
@@ -183,12 +183,12 @@ MonoBehaviour:
   jumpForce: 13
   interactRange: 1
   wallJumpPush: 6
-  wallJumpTime: 0.1
+  wallJumpTime: 0.2
   wallGraceTime: 0.15
   deathHeight: -10
   groundLayer:
     serializedVersion: 2
-    m_Bits: 640
+    m_Bits: 384
   wallLayer:
     serializedVersion: 2
     m_Bits: 512
