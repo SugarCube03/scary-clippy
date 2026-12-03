@@ -13,7 +13,7 @@ public class ScreenPiece : MonoBehaviour, IPickable
     public void PickUp(Transform player)
     {
         transform.SetParent(player);                         // follow Clippy
-        transform.localPosition = new Vector3(0f, 1f, 0f);   // sit on Clippy's head
+        transform.localPosition = new Vector3(0f, 0.8f, 0f);   // sit on Clippy's head
         foreach (ICarryReaction r in GetComponents<ICarryReaction>()) r.OnPickedUp();
     }
 

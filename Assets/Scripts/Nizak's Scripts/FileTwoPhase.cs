@@ -22,9 +22,7 @@ public class FileTwoPhase : LevelPhase
     [SerializeField] private OneShotTrigger crossing;
     [SerializeField] private Transform trashSpotB;
 
-    [Header("Respawn")]
-    [SerializeField] private ClippyPlayer clippy;
-    [SerializeField] private Transform spawnSpotB;
+
 
     public override IEnumerator RunSection()
     {
@@ -37,7 +35,6 @@ public class FileTwoPhase : LevelPhase
         Reveal(platforms, MenuWall);
 
         trash.transform.position = trashSpotB.position;
-        clippy.ChangeSpawnPoint(spawnSpotB);
 
         yield return WaitForDrop(trash);
 
